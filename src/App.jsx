@@ -57,7 +57,7 @@ function App() {
 
     try {
       const response = await axios({
-        url: "https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash-latest:generateContent?key=AIzaSyBIs_jCUvLOP_lWzdFs0HXrLfDSAVvsp-0",
+        url: "#API_KEY,
         method: "post",
         data: { contents: [{ parts: [{ text: question }] }] },
       });
